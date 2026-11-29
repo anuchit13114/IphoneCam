@@ -1,5 +1,5 @@
 import Foundation
-import ImageCaptureCore
+@preconcurrency import ImageCaptureCore
 import CoreImage
 import UIKit
 
@@ -163,7 +163,7 @@ final class SonyUSBPTPManager: NSObject {
         let camName = camera.name ?? "Sony A7R III"
 
         // Check PTP capability
-        let canPTP = camera.capabilities.contains(.cameraDeviceCanAcceptPTPCommands)
+        let canPTP = camera.capabilities.contains(ICDeviceCapability.cameraDeviceCanAcceptPTPCommands.rawValue)
         emitLog(.info, "ความสามารถ PTP Pass-Through: \(canPTP ? "รองรับ" : "ไม่พบ flag (จะทดลองส่งคำสั่ง)")")
 
         streamTask?.cancel()
