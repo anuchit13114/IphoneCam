@@ -1,0 +1,42 @@
+name: Build iOS & iPadOS IPA (AlphaMonitor)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: xcode-select -p && xcodebuild -version
+
+      - name: Build unsigned Release .app for iPhone & iPad
+        run: |
+          xcodebuild \
+            -project AlphaMonitor.xcodeproj \
+            -scheme AlphaMonitor \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build
+
+      - name: Package unsigned .ipa
+        run: |
+          mkdir -p build/Payload
+          cp -R build/DerivedData/Build/Products/Release-iphoneos/AlphaMonitor.app build/Payload/
+          cd build
+          zip -r -q AlphaMonitor-unsigned.ipa Payload
+
+      - name: Upload AlphaMonitor.ipa artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AlphaMonitor-iOS-IPA
+          path: build/AlphaMonitor-unsigned.ipa

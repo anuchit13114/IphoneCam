@@ -1,0 +1,345 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA1000012C00000100000001 /* AlphaMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000012C00000100000001 /* AlphaMonitorApp.swift */; };
+		AA1000022C00000100000001 /* MonitorTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000022C00000100000001 /* MonitorTypes.swift */; };
+		AA1000032C00000100000001 /* SonyPTPProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000032C00000100000001 /* SonyPTPProtocol.swift */; };
+		AA1000042C00000100000001 /* SonyUSBPTPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000042C00000100000001 /* SonyUSBPTPManager.swift */; };
+		AA1000052C00000100000001 /* UVCCaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000052C00000100000001 /* UVCCaptureManager.swift */; };
+		AA1000062C00000100000001 /* DemoFeedManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000062C00000100000001 /* DemoFeedManager.swift */; };
+		AA1000072C00000100000001 /* MonitorImageProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000072C00000100000001 /* MonitorImageProcessor.swift */; };
+		AA1000082C00000100000001 /* MonitorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000082C00000100000001 /* MonitorViewModel.swift */; };
+		AA1000092C00000100000001 /* MonitorOverlayViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000092C00000100000001 /* MonitorOverlayViews.swift */; };
+		AA1000102C00000100000001 /* MonitorSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000102C00000100000001 /* MonitorSheets.swift */; };
+		AA1000112C00000100000001 /* MonitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000112C00000100000001 /* MonitorView.swift */; };
+		AA1000122C00000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB1000122C00000100000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB1000002C00000100000001 /* AlphaMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AlphaMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB1000012C00000100000001 /* AlphaMonitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlphaMonitorApp.swift; sourceTree = "<group>"; };
+		BB1000022C00000100000001 /* MonitorTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorTypes.swift; sourceTree = "<group>"; };
+		BB1000032C00000100000001 /* SonyPTPProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyPTPProtocol.swift; sourceTree = "<group>"; };
+		BB1000042C00000100000001 /* SonyUSBPTPManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonyUSBPTPManager.swift; sourceTree = "<group>"; };
+		BB1000052C00000100000001 /* UVCCaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UVCCaptureManager.swift; sourceTree = "<group>"; };
+		BB1000062C00000100000001 /* DemoFeedManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoFeedManager.swift; sourceTree = "<group>"; };
+		BB1000072C00000100000001 /* MonitorImageProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorImageProcessor.swift; sourceTree = "<group>"; };
+		BB1000082C00000100000001 /* MonitorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorViewModel.swift; sourceTree = "<group>"; };
+		BB1000092C00000100000001 /* MonitorOverlayViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorOverlayViews.swift; sourceTree = "<group>"; };
+		BB1000102C00000100000001 /* MonitorSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorSheets.swift; sourceTree = "<group>"; };
+		BB1000112C00000100000001 /* MonitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorView.swift; sourceTree = "<group>"; };
+		BB1000122C00000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB1000132C00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC1000012C00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DD1000002C00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				DD1000012C00000100000001 /* AlphaMonitor */,
+				DD1000022C00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD1000012C00000100000001 /* AlphaMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000012C00000100000001 /* AlphaMonitorApp.swift */,
+				DD1000032C00000100000001 /* Models */,
+				DD1000042C00000100000001 /* PTP */,
+				DD1000052C00000100000001 /* Capture */,
+				DD1000062C00000100000001 /* Processing */,
+				DD1000072C00000100000001 /* ViewModels */,
+				DD1000082C00000100000001 /* Views */,
+				DD1000092C00000100000001 /* Resources */,
+			);
+			path = AlphaMonitor;
+			sourceTree = "<group>";
+		};
+		DD1000022C00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000002C00000100000001 /* AlphaMonitor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD1000032C00000100000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000022C00000100000001 /* MonitorTypes.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DD1000042C00000100000001 /* PTP */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000032C00000100000001 /* SonyPTPProtocol.swift */,
+				BB1000042C00000100000001 /* SonyUSBPTPManager.swift */,
+			);
+			path = PTP;
+			sourceTree = "<group>";
+		};
+		DD1000052C00000100000001 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000052C00000100000001 /* UVCCaptureManager.swift */,
+				BB1000062C00000100000001 /* DemoFeedManager.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		DD1000062C00000100000001 /* Processing */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000072C00000100000001 /* MonitorImageProcessor.swift */,
+			);
+			path = Processing;
+			sourceTree = "<group>";
+		};
+		DD1000072C00000100000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000082C00000100000001 /* MonitorViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		DD1000082C00000100000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000092C00000100000001 /* MonitorOverlayViews.swift */,
+				BB1000102C00000100000001 /* MonitorSheets.swift */,
+				BB1000112C00000100000001 /* MonitorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DD1000092C00000100000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000132C00000100000001 /* Info.plist */,
+				BB1000122C00000100000001 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE1000012C00000100000001 /* AlphaMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF1000022C00000100000001 /* Build configuration list for PBXNativeTarget "AlphaMonitor" */;
+			buildPhases = (
+				CC1000022C00000100000001 /* Sources */,
+				CC1000012C00000100000001 /* Frameworks */,
+				CC1000032C00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AlphaMonitor;
+			productName = AlphaMonitor;
+			productReference = BB1000002C00000100000001 /* AlphaMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE1000002C00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					EE1000012C00000100000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = FF1000012C00000100000001 /* Build configuration list for PBXProject "AlphaMonitor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = th;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				th,
+				en,
+				Base,
+			);
+			mainGroup = DD1000002C00000100000001;
+			productRefGroup = DD1000022C00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE1000012C00000100000001 /* AlphaMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC1000032C00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000122C00000100000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC1000022C00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000012C00000100000001 /* AlphaMonitorApp.swift in Sources */,
+				AA1000022C00000100000001 /* MonitorTypes.swift in Sources */,
+				AA1000032C00000100000001 /* SonyPTPProtocol.swift in Sources */,
+				AA1000042C00000100000001 /* SonyUSBPTPManager.swift in Sources */,
+				AA1000052C00000100000001 /* UVCCaptureManager.swift in Sources */,
+				AA1000062C00000100000001 /* DemoFeedManager.swift in Sources */,
+				AA1000072C00000100000001 /* MonitorImageProcessor.swift in Sources */,
+				AA1000082C00000100000001 /* MonitorViewModel.swift in Sources */,
+				AA1000092C00000100000001 /* MonitorOverlayViews.swift in Sources */,
+				AA1000102C00000100000001 /* MonitorSheets.swift in Sources */,
+				AA1000112C00000100000001 /* MonitorView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		FF1000112C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF1000122C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FF1000212C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AlphaMonitor/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bnjschool.AlphaMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF1000222C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AlphaMonitor/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bnjschool.AlphaMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF1000012C00000100000001 /* Build configuration list for PBXProject "AlphaMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF1000112C00000100000001 /* Debug */,
+				FF1000122C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF1000022C00000100000001 /* Build configuration list for PBXNativeTarget "AlphaMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF1000212C00000100000001 /* Debug */,
+				FF1000222C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE1000002C00000100000001 /* Project object */;
+}
